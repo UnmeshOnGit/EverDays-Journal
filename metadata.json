@@ -1,0 +1,6 @@
+{
+  "name": "EverDays-Your Daily Journal",
+  "description": "A private, beautiful daily journaling app designed for long-term memory keeping with local Room security, statistics, mood tracking, photo attachments, and backup systems.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

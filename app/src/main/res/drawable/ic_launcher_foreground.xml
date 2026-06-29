@@ -1,0 +1,69 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Opened Book (White/Ivory Pages with Dark Sage accent border) -->
+    <!-- Left Page -->
+    <path
+        android:fillColor="#F6FDEB"
+        android:strokeColor="#173313"
+        android:strokeWidth="3.2"
+        android:strokeLineJoin="round"
+        android:strokeLineCap="round"
+        android:pathData="M 54,76 C 42,76 28,70 18,74 L 18,34 C 28,30 42,36 54,36 Z" />
+        
+    <!-- Right Page -->
+    <path
+        android:fillColor="#F6FDEB"
+        android:strokeColor="#173313"
+        android:strokeWidth="3.2"
+        android:strokeLineJoin="round"
+        android:strokeLineCap="round"
+        android:pathData="M 54,76 C 66,76 80,70 90,74 L 90,34 C 80,30 66,36 54,36 Z" />
+
+    <!-- Book Spine & Binding Details -->
+    <path
+        android:strokeColor="#173313"
+        android:strokeWidth="2.8"
+        android:strokeLineCap="round"
+        android:pathData="M 18,74 C 28,70 42,76 54,76 C 66,76 80,70 90,74" />
+        
+    <!-- Left interior page lines -->
+    <path
+        android:strokeColor="#8B9E7C"
+        android:strokeWidth="1.8"
+        android:strokeLineCap="round"
+        android:pathData="M 26,44 Q 37,41 46,44 M 26,52 Q 37,49 46,52 M 26,60 Q 37,57 46,60" />
+
+    <!-- Right interior page lines -->
+    <path
+        android:strokeColor="#8B9E7C"
+        android:strokeWidth="1.8"
+        android:strokeLineCap="round"
+        android:pathData="M 62,44 Q 71,41 82,44 M 62,52 Q 71,49 82,52 M 62,60 Q 71,57 82,60" />
+
+    <!-- Elegant Fountain Pen resting in the middle crease -->
+    <!-- Pen Nib -->
+    <path
+        android:fillColor="#EAD267"
+        android:strokeColor="#173313"
+        android:strokeWidth="1.5"
+        android:pathData="M 54,23 L 50,30 L 58,30 Z" />
+    <path
+        android:strokeColor="#173313"
+        android:strokeWidth="1.2"
+        android:pathData="M 54,23 L 54,29" />
+    <!-- Pen body/shaft -->
+    <path
+        android:fillColor="#173313"
+        android:pathData="M 51.5,30 L 56.5,30 L 56.5,84 L 51.5,84 Z" />
+    <!-- Pen golden decorative accents -->
+    <path
+        android:fillColor="#EAD267"
+        android:pathData="M 51.5,42 L 56.5,42 L 56.5,45 L 51.5,45 Z" />
+    <path
+        android:fillColor="#EAD267"
+        android:pathData="M 51.5,72 L 56.5,72 L 56.5,75 L 51.5,75 Z" />
+</vector>
